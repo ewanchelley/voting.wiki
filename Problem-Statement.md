@@ -1,0 +1,7 @@
+An important problem when running an election is choosing the best algorithm to produce the final ranking of candidates such that this ranking is representative of the voter’s preferences as a whole. The aim of this project is to investigate and compare different preference aggregation algorithms.
+
+
+For a given election where there are k candidates and n voters, a potential overall ranking can be proposed.  The degree to which a given voter agrees with this proposed ranking will depend on how similar the ranking is to the voters own ranking. One way to quantify the level of agreement between two rankings is by calculating the Kendall distance between the rankings. This is defined as the number of pairwise disagreements between the rankings (therefore a lower Kendall distance implies more agreement between rankings and a distance of 0 means the rankings are identical). 
+
+
+For any potential ranking of candidates, the Kendall distance to each voters personal ranking can be calculated and the sum of these distances measured. A ranking which minimises the sum of Kendall distances is called a Kendall consensus. Since there can be multiple rankings with the same minimum sum of Kendall distances, there are subsets of the Kemeny consensus (i.e. topologically sorted, weakly/strongly popular) which impose more strict criteria in order to find an optimal ranking. This project will aim to investigate the relationship between these rankings.  
