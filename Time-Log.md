@@ -85,3 +85,75 @@
 * *2 hours* Create basic Borda Count calculator using input rankings
 * *1.5 hours* Prepare for meeting (i.e. notes, GitHub pages)
 
+### 28 Oct 2021
+* *0.5 hours* Meeting prep
+* *0.5 hours* Supervisor meeting 5
+* *1 hour* Write up meeting notes and plan for week ahead
+
+### 29 Oct 2021
+* *2.5 hours* Improvements to borda page
+* *1 hour* Debugging rankings input
+
+## Week 7
+
+### 1 November 2021
+* *2.5 hours* reading visjs documentation and exerimenting with drawing graphs
+
+### 3 November 2021
+* *1 hour* Adjusting visjs graph parameters
+
+### 5 November 2021
+* *5.5 hours* Construct and display majority graph from rankings list
+
+### 6 November 2021
+* *2 hours* Ability to add random ranking
+* *4 hours* Improved rankings input (Ability to scroll rankings and auto scroll to bottom, deal with commas and spaces correctly in input)
+
+### 7 November 2021
+* *3 hours* Added plurality page and algorithm
+
+## Week 8 
+
+### 8 November 2021
+* *1 hour* Improved formatting
+* *1 hour* debugging rankings not auto-updating
+
+### 10 November 2021
+* *3.5 hours* Debugging and getting gh-pages to correctly auto deploy
+
+### 11 November 2021
+* *1.5 hours* Meeting prep
+* *1 hour* Supervisor meeting 6
+* *1 hour* Write up notes and plan for next week
+
+## Week 9
+
+### 15 November 2021
+* *5.5 hours* Improved formatting and parameters for visjs majority graph
+
+### 16 November 2021
+* *4 hours* Reading and understanding integer programming problem, doing calculations to better understand the problem
+
+## 17 November 2021
+* *4 hours* Implementing integer programming for kemeny first two constraints
+
+## 18 November 2021
+* *1 hour* Meeting prep
+* *1 hour* Supervisor meeting 7
+
+## 19 November 2021
+* *1 hour* Writing up and reading through notes from meeting to plan integer programming approach
+
+### Week 10
+
+## 22 November 2021
+* *1.5 hours* Reading/ understanding LP file format for integer programming
+
+## 24 November 2021
+* *4 hours* Implemented integer programming for kemeny using ReformatLP 
+* *3.5 hours* Formatted kemeny page to show consensus ranking, score, avg score
+
+## 25 November 2021
+* *2 hours* Update timelog from written notes, push changes, prep for meeting
+* *0.5 hours* Research best testing approach
+* ** Supervisor meeting 8
