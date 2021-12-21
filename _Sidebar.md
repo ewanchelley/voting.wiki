@@ -1,6 +1,7 @@
 # Wiki
 
 ## General
+* [Home][home]
 * [Timelog][timelog]
 * [Problem Statement (Requirements Gathering)][problem]
 * [Requirements Gathering (MOSCOW)][requirements]
@@ -23,6 +24,7 @@
 
 ### Semester 2
 
+[home]: https://github.com/ewanchelley/voting/wiki
 [timelog]: https://github.com/ewanchelley/voting/wiki/Time-Log
 [problem]: https://github.com/ewanchelley/voting/wiki/Problem-Statement
 [requirements]: https://github.com/ewanchelley/voting/wiki/Requirements-Gathering-(MOSCOW)
