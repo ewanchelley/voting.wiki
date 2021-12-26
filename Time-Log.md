@@ -5,7 +5,7 @@
 * 2314806C
 * Supervised by Professor David Manlove
 
-## Week 2
+## Week 2 (Week beginning 27/09)
 
 ### 28 Sep 2021
 
@@ -18,7 +18,7 @@
 * *0.5 hours* Supervisor meeting 1
 * *0.5 hours* Write up minutes from meeting
 
-## Week 3
+## Week 3 (Week beginning 04/10)
 
 ### 06 Oct 2021
 * *3 hours* Write problem statement, requirements
@@ -34,7 +34,7 @@
 * *0.5 hours* Make changes to requirements
 * *1 hour* Set up Angular project
 
-## Week 4
+## Week 4 (Week beginning 11/10)
 
 ### 11 Oct 2021
 * *1 hour* Background reading on voting systems
@@ -52,7 +52,7 @@
 ### 15 Oct 2021
 * *2 hours* Created basic structure of web app from wireframe with bootstrap
 
-## Week 5
+## Week 5 (Week beginning 18/10)
 
 ### 18 Oct 2021
 * *2.5 hours* Created Kendall component and tried to implement sortable
@@ -76,7 +76,7 @@
 * *4.5 hours* Refactor code, introduce service to deal with rankings
 * *0.5 hours* Create Trello to track requirements
 
-## Week 6
+## Week 6 (Week beginning 25/10)
 
 ### 26 Oct 2021
 * *5 hours* Added file upload functionality and fixed routing
@@ -94,7 +94,7 @@
 * *2.5 hours* Improvements to borda page
 * *1 hour* Debugging rankings input
 
-## Week 7
+## Week 7 (Week beginning 01/11)
 
 ### 1 November 2021
 * *2.5 hours* reading visjs documentation and exerimenting with drawing graphs
@@ -112,7 +112,7 @@
 ### 7 November 2021
 * *3 hours* Added plurality page and algorithm
 
-## Week 8 
+## Week 8 (Week beginning 08/11)
 
 ### 8 November 2021
 * *1 hour* Improved formatting
@@ -126,7 +126,7 @@
 * *1 hour* Supervisor meeting 6
 * *1 hour* Write up notes and plan for next week
 
-## Week 9
+## Week 9 (Week beginning 15/11)
 
 ### 15 November 2021
 * *5.5 hours* Improved formatting and parameters for visjs majority graph
@@ -134,26 +134,84 @@
 ### 16 November 2021
 * *4 hours* Reading and understanding integer programming problem, doing calculations to better understand the problem
 
-## 17 November 2021
+### 17 November 2021
 * *4 hours* Implementing integer programming for kemeny first two constraints
 
-## 18 November 2021
+### 18 November 2021
 * *1 hour* Meeting prep
 * *1 hour* Supervisor meeting 7
 
-## 19 November 2021
+### 19 November 2021
 * *1 hour* Writing up and reading through notes from meeting to plan integer programming approach
 
-### Week 10
+## Week 10 (Week beginning 22/11)
 
-## 22 November 2021
+### 22 November 2021
 * *1.5 hours* Reading/ understanding LP file format for integer programming
 
-## 24 November 2021
+### 24 November 2021
 * *4 hours* Implemented integer programming for kemeny using ReformatLP 
 * *3.5 hours* Formatted kemeny page to show consensus ranking, score, avg score
 
-## 25 November 2021
+### 25 November 2021
 * *2 hours* Update timelog from written notes, push changes, prep for meeting
 * *0.5 hours* Research best testing approach
-* ** Supervisor meeting 8
+* *1 hour* Supervisor meeting 8
+* *0.5 hours* Write up notes
+
+### 26 November 2021
+* *4 hours* Understanding IP model for popular ranking
+
+## Week 11 (Week beginning 29/11)
+
+### 29 November 2021
+* *5 hours* Implementing weakly popular ranking
+
+### 1 December 2021
+* *3 hours* Debugging weakly popular IP model
+* *0.5 hours* Prepare for meeting
+
+### 2 December 2021
+* *1 hour* Supervisor meeting 9
+* *0.5 hours* Write up notes
+
+## Week 12 (Week beginning 06/12)
+
+### 11 December 2021
+* *2 hours* Debugging weakly popular IP model
+
+### 12 December 2021
+* *2.5 hours* Debugging weakly popular IP model
+
+## Week 13 (Week beginning 13/12)
+
+### 14 December 2021
+* *1.5 hours* Refactoring kemeny methods
+* *3.5 hours* Create brute force for kemeny
+
+### 15 December 2021
+* *1 hour* Debugging weakly popular IP model 
+
+### 16 December 2021
+* *1 hour* Supervisor meeting 10
+* *1 hour* Write status report
+
+### 17 December 2021
+* *1 hour* Write status report
+
+## Week 14 (Week beginning 20/12)
+
+### 21 December 2021
+* *3 hours* Reformatting Weakly popular constraints
+* *1.5 hours* Final changes to get weakly popular working
+* *2 hours* Refactoring and started strongly popular
+
+### 22 December 2021
+* *5 hours* Refactoring and got strongly popular working
+* *2.5 hours* HTML for popularity page
+
+### 23 December 2021
+* *7 hours* HTML and formatting popularity page
+
+### 26 December 2021
+* *2 hours* User interface for popular page
