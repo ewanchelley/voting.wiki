@@ -216,7 +216,12 @@
 ### 26 December 2021
 * *2 hours* User interface for popular page
 
+## Week 15 (Week beginning 27/12)
+
 ### 27 December 2021
 * *3 hours* Brute force popular ranking
 * *2 hours* Timing BF vs IP for kemeny and popular ranking
 * *1 hour* Experimenting with popular ranking page and searching for weakly not strongly popular rankings
+
+### 28 December 2021
+* *2 hours* Calculate topological ordering from majority graph
