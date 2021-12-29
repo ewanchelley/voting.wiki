@@ -225,3 +225,4 @@
 
 ### 28 December 2021
 * *2 hours* Calculate topological ordering from majority graph
+* *5 hours* Improving layout
