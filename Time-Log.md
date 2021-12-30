@@ -226,3 +226,10 @@
 ### 28 December 2021
 * *2 hours* Calculate topological ordering from majority graph
 * *5 hours* Improving layout
+
+### 29 December 2021
+* *2 hours* Get all possible topological orderings recursively
+* *1 hours* Debugging topological
+* *4 hours* Instant runoff voting implemented
+* *1.5 hours* Warn icons in sidebar
+* *2 hours* Add random set of rankings
