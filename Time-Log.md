@@ -233,3 +233,7 @@
 * *4 hours* Instant runoff voting implemented
 * *1.5 hours* Warn icons in sidebar
 * *2 hours* Add random set of rankings
+
+
+### 10 January 2022
+* *3 hours* Started implementing toast messages
