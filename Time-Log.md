@@ -237,3 +237,8 @@
 
 ### 10 January 2022
 * *3 hours* Started implementing toast messages
+
+### 11 January 2022
+* *3 hours* Finished implementing toast
+* *1 hour* Meeting prep
+* ** Supervisor meeting 11
