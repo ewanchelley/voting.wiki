@@ -234,6 +234,10 @@
 * *1.5 hours* Warn icons in sidebar
 * *2 hours* Add random set of rankings
 
+## Week 16 (Week beginning 03/01)
+* No work completed
+
+## Week 17 (Week beginning 10/01)
 
 ### 10 January 2022
 * *3 hours* Started implementing toast messages
@@ -242,3 +246,7 @@
 * *3 hours* Finished implementing toast
 * *1 hour* Meeting prep
 * ** Supervisor meeting 11
+
+## Week 17 (Week beginning 10/01)
+## Week 17 (Week beginning 10/01)
+## Week 17 (Week beginning 10/01)
