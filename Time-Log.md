@@ -245,8 +245,47 @@
 ### 11 January 2022
 * *3 hours* Finished implementing toast
 * *1 hour* Meeting prep
-* ** Supervisor meeting 11
+* *1 hour* Supervisor meeting 11
 
-## Week 17 (Week beginning 10/01)
-## Week 17 (Week beginning 10/01)
-## Week 17 (Week beginning 10/01)
+
+## Week 18 (Week beginning 17/01)
+
+### 18 January 2022
+* *1.5 hour* Meeting prep
+* *1 hour* Supervisor meeting 12
+
+### 20 January 2022
+* *4 hours* Add tabs for learning/run algorithm pages
+
+## Week 19 (Week beginning 24/01)
+
+### 24 January 2022
+* *3 hour* Create Borda learn page
+
+### 25 January 2022
+* *1 hour* Meeting prep
+* *1 hour* Supervisor meeting 13
+
+### 27 January 2022
+* *4 hours* Fixing bug with tabs styling and routing
+* *2 hours* Styling
+
+## Week 20 (Week beginning 31/01)
+
+### 31 January 2022
+* *2.5 hours* Fixed file input bug
+* *8 hours* Writing remaining learn pages
+
+### 01 February 2022
+* *3.5 hours* Wrote Kemeny learn page
+* *4.5 hours* Added export functionality for rankings
+* *1.5 hour* Meeting prep
+* *1 hour* Supervisor meeting 14
+
+## Week 21 (Week beginning 07/02)
+## Week 22 (Week beginning 14/02)
+## Week 23 (Week beginning 21/02)
+## Week 24 (Week beginning 28/02)
+## Week 25 (Week beginning 07/03)
+## Week 26 (Week beginning 14/03)
+## Week 27 (Week beginning 21/03)
