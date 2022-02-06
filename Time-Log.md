@@ -286,6 +286,9 @@
 * *3.5 hours* Writing up meeting notes, planning user study
 * *1.5 hours* Add external hyperlinks template and links
 
+### 06 February 2022
+* *2 hours* Adding colour, restyling and fixing Kendall page
+
 ## Week 21 (Week beginning 07/02)
 ## Week 22 (Week beginning 14/02)
 ## Week 23 (Week beginning 21/02)
