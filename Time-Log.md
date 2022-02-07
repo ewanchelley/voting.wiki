@@ -289,6 +289,9 @@
 ### 06 February 2022
 * *2 hours* Adding colour, restyling and fixing Kendall page
 
+### 07 February 2022
+* *5 hours* Learn pages and Kemeny page improvements
+
 ## Week 21 (Week beginning 07/02)
 ## Week 22 (Week beginning 14/02)
 ## Week 23 (Week beginning 21/02)
