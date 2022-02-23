@@ -288,12 +288,33 @@
 
 ### 06 February 2022
 * *2 hours* Adding colour, restyling and fixing Kendall page
+* *1.5 hours* Started making user study task sheet
 
 ### 07 February 2022
 * *5 hours* Learn pages and Kemeny page improvements
 
 ## Week 21 (Week beginning 07/02)
+
+### 08 February 2022
+* *4.5 hours* Improvements to popular page, popular learn page
+* *1 hour* Meeting prep
+* *1 hour* Supervisor meeting 15
+
 ## Week 22 (Week beginning 14/02)
+
+### 15 February 2022
+* *4.5 hours* Ranking input redesign
+* *2 hours* Interesting ranking sets
+* *2.5 hours* Show pairwise disagreements for Kendall distance
+
+### 16 February 2022
+* *2.5 hours* Kendall distances to all candidates
+* *3 hours* Created Google doc, wrote user study tasks
+
+### 17 February 2022
+* *0.5 hour* Meeting prep
+* *1 hour* Supervisor meeting 16
+
 ## Week 23 (Week beginning 21/02)
 ## Week 24 (Week beginning 28/02)
 ## Week 25 (Week beginning 07/03)
