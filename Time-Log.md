@@ -314,8 +314,42 @@
 ### 17 February 2022
 * *0.5 hour* Meeting prep
 * *1 hour* Supervisor meeting 16
+* *0.5 hours* Write up notes
+
+### 20 February
+* *2 hours* User study
 
 ## Week 23 (Week beginning 21/02)
+
+### 21 February
+* *7 hours* User study task sheet and Google doc
+
+### 22 February 2022
+* *5 hours* Created and wrote home page
+* *0.5 hours* Created about page
+* *0.5 hours* User study
+
+
+### 23 February 2022
+* *2.5 hours* Refactoring
+* *2 hours* Changing fonts and styling
+* *4.5 hours* Clear button for rankings, deal with empty ranking lists
+* *2 hours* Finish Popular learn page
+* *1.5 hours* Styling improvements on Kendall page
+
+### 24 February 2022
+* *4 hours* Writing About page and preparing for meeting
+* *1.5 hours* Changing Kemeny page format
+* *1 hour* Supervisor meeting 17
+* *0.5 hours* Write up notes
+
+### 27 February 2022
+* *2 hours* Changing site title and styling
+* *1 hour* Finished writing About page
+* *1.5 hours* Reading all text and rephrasing
+* *1 hour* Planning rest of project
+* *1.5 hours* Finishing up User study 
+
 ## Week 24 (Week beginning 28/02)
 ## Week 25 (Week beginning 07/03)
 ## Week 26 (Week beginning 14/03)
