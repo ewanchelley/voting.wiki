@@ -351,6 +351,14 @@
 * *1.5 hours* Finishing up User study 
 
 ## Week 24 (Week beginning 28/02)
+
+### 01 March 2022
+* *1 hour* Finishing and distributing user study
+* *4 hours* Structuring dissertation and beginning to write
+
+
+
+
 ## Week 25 (Week beginning 07/03)
 ## Week 26 (Week beginning 14/03)
 ## Week 27 (Week beginning 21/03)
