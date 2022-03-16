@@ -353,12 +353,41 @@
 ## Week 24 (Week beginning 28/02)
 
 ### 01 March 2022
-* *1 hour* Finishing and distributing user study
+* *2 hour* Finishing and distributing user study
 * *4 hours* Structuring dissertation and beginning to write
 
+### 02 March 2022
+* *5 hours* Dissertation writing - Introduction, Background
 
+### 03 March 2022
+* *4 hours* Writing dissertation and meeting prep
+* *1 hour* Supervisor Meeting 18
 
+### 04 March 2022
+* *6.5 hours* Dissertation writing - Background
+
+### 05 March 2022
+* *5 hours* Dissertation writing - Background, Requirements
+
+### 06 March 2022
+* *5 hours* Dissertation writing - Requirements
 
 ## Week 25 (Week beginning 07/03)
+
+### 08 March 2022
+* *4 hours* Dissertation writing - Requirements
+
+### 09 March 2022
+* *6 hours* Dissertation writing - Various sections
+
+### 10 March 2022
+* *0.5 hours* Meeting prep
+* *1 hour* Supervisor Meeting 19
+
 ## Week 26 (Week beginning 14/03)
+
+### 16 March 2022
+* *XX hour* Dissertation writing - 
+
 ## Week 27 (Week beginning 21/03)
+## Week 28 (Week beginning 28/03)
