@@ -387,7 +387,7 @@
 ## Week 26 (Week beginning 14/03)
 
 ### 16 March 2022
-* *XX hour* Dissertation writing - 
+* *7.5 hour* Dissertation writing - Background, Design
 
 ## Week 27 (Week beginning 21/03)
 ## Week 28 (Week beginning 28/03)
