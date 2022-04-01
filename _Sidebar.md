@@ -5,6 +5,7 @@
 * [Timelog][timelog]
 * [Problem Statement][problem]
 * [Requirements Gathering (MOSCOW)][requirements]
+* [User Manual][manual]
 
 
 ## Meetings
@@ -42,7 +43,7 @@
 [timelog]: https://github.com/ewanchelley/voting/wiki/Time-Log
 [problem]: https://github.com/ewanchelley/voting/wiki/Problem-Statement
 [requirements]: https://github.com/ewanchelley/voting/wiki/Requirements-Gathering-(MOSCOW)
-
+[manual]: https://github.com/ewanchelley/voting/wiki/manual
 
 
 [meeting1]: https://github.com/ewanchelley/voting/wiki/Meeting-1-(30-09-21)
