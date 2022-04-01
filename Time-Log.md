@@ -387,7 +387,57 @@
 ## Week 26 (Week beginning 14/03)
 
 ### 16 March 2022
-* *7.5 hour* Dissertation writing - Background, Design
+* *7 hours* Dissertation writing - Background, Design
+
+### 17 March 2022
+* *7 hours* Dissertation writing - Background
+
+### 18 March 2022
+* *4 hours* Dissertation writing - Design
+
+### 19 March 2022
+* *8 hours* Dissertation writing - Design, Implementation
+
+### 20 March 2022
+* *7.5 hours* Dissertation writing - Implementation, Structure
 
 ## Week 27 (Week beginning 21/03)
+
+### 21 March 2022
+* *6 hours* Dissertation writing - Design
+
+### 22 March 2022
+* *0.5 hours* Meeting prep
+* *1.5 hours* Supervisor Meeting 20
+
+### 23 March 2022
+* *9 hours* Dissertation writing - Implementation
+
+### 25 March 2022
+* *8 hours* Dissertation writing - Evaluation (and testing/experimentation IP vs BF)
+
+### 26 March 2022
+* *7.5 hours* Dissertation writing - Evaluation
+
+### 27 March 2022
+* *7 hours* Dissertation writing - Evaluation, Design
+
 ## Week 28 (Week beginning 28/03)
+
+### 28 March 2022
+* *9 hours* Dissertation writing - Implementation, Design, Evaluation
+
+### 29 March 2022
+* *0.5 hours* Meeting prep
+* *1 hour* Supervisor Meeting 21
+* *5 hours* Dissertation writing - Implementation, Conclusion
+
+### 30 March 2022
+* *9 hours* Dissertation writing - Implementation, Conclusion, Tidying everything up
+
+### 31 March 2022
+* *9 hours* Dissertation writing - Conclusion, Tidying up
+* *2 hours* Creating presentation video
+
+### 1 April 2022
+* *8 hours* Finishing video, final touches and putting together documents
